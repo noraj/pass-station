@@ -13,7 +13,7 @@ GEM
     commonmarker (3.1.0)
       rb_sys (~> 0.9)
     commonmarker (3.1.0-x86_64-linux)
-    csv (3.3.7)
+    csv (3.4.0)
     docopt (0.6.1)
     drb (2.2.3)
     json (3.2.0)
@@ -65,7 +65,7 @@ PLATFORMS
 DEPENDENCIES
   bundler (~> 4.0)
   commonmarker (~> 3.1)
-  csv (~> 3.3)
+  csv (~> 3.4)
   docopt (~> 0.6)
   minitest (~> 6.1)
   paint (~> 2.3)
